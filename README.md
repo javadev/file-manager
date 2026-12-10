@@ -5,7 +5,8 @@
 [![CodeQL](https://github.com/javadev/file-manager/actions/workflows/codeql-analysis.yml/badge.svg)](https://github.com/javadev/file-manager/actions/workflows/codeql-analysis.yml)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 [![Java](https://img.shields.io/badge/Java-8%2B-blue.svg)](https://www.java.com)
-[![GitHub stars](https://img.shields.io/github/stars/javadev/file-manager.svg?style=social)](https://github.com/javadev/file-manager)
+[![](https://img.shields.io/github/stars/javadev/file-manager?style=flat-square)](https://github.com/javadev/file-manager)
+
 
 **FileMan** is a lightweight, cross-platform desktop file manager written in pure Java Swing. It lets you browse your file system and view file details. It can also open, edit, print, create, copy, rename and delete files and directories.
 
